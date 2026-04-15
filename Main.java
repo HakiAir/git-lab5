@@ -17,7 +17,7 @@ public class Main {
 		
         double resultB = (x - y) * b;
 		
-        double resultC = Math.max(x, y) + c;
+        double resultC = (x + y) / c;
 
 
 		//Вывод в консоль
