@@ -20,7 +20,7 @@ public class Main {
         double resultC = (x * y) + c;
 
 
-		
+		//Вывод в консоль
         System.out.println("Block A = " + resultA);
 		
         System.out.println("Block B = " + resultB);
