@@ -1,0 +1,30 @@
+public class Main {
+    public static void main(String[] args) 
+	{
+		
+		double x = 2;
+		
+        double y = 2;
+
+        double a = 2;
+		
+        double b = 2;
+		
+        double c = 2;
+
+		
+        double resultA = (x - y) * a;
+		
+        double resultB = (x - y) * b;
+		
+        double resultC = (x * y) + c;
+
+
+		
+        System.out.println("Block A = " + resultA);
+		
+        System.out.println("Block B = " + resultB);
+		
+        System.out.println("Block C = " + resultC);
+    }
+}
