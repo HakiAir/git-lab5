@@ -13,7 +13,7 @@ public class Main {
         double c = 2;
 
 		//Вычисление
-        double resultA = (x * y) - a;
+        double resultA = (x / y) + a;
 		
         double resultB = (x - y) * b;
 		
