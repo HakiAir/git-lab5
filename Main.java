@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) 
 	{
-		
+		//Стартовые величины
 		double x = 2;
 		
         double y = 2;
