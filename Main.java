@@ -15,7 +15,7 @@ public class Main {
 		//Вычисление
         double resultA = (x - y) * a;
 		
-        double resultB = Math.sqrt(x) * b;
+        double resultB = (y - x) * b;
 		
         double resultC = (x * y) + c;
 
