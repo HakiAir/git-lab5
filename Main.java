@@ -17,7 +17,7 @@ public class Main {
 		
         double resultB = (x - y) * b;
 		
-        double resultC = (x + y) / c;
+        double resultC = (x * y) - c;
 
 
 		//Вывод в консоль
